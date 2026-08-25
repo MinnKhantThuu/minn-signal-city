@@ -22,17 +22,35 @@ export const Route = createRootRoute({
       { property: 'og:title', content: 'Minn Khant Thu — Signal City' },
       { property: 'og:type', content: 'website' },
       {
+        property: 'og:url',
+        content: 'https://minn-khant-thu-signal-city.esazogice18.chatgpt.site',
+      },
+      {
         property: 'og:description',
         content: 'Mobile craft, web systems, and production delivery in one explorable city.',
       },
+      {
+        property: 'og:image',
+        content: 'https://minn-khant-thu-signal-city.esazogice18.chatgpt.site/og.png',
+      },
+      { property: 'og:image:width', content: '1200' },
+      { property: 'og:image:height', content: '630' },
+      { property: 'og:image:alt', content: 'Minn Khant Thu — Signal City social preview' },
       { name: 'twitter:card', content: 'summary_large_image' },
       { name: 'twitter:title', content: 'Minn Khant Thu — Signal City' },
       {
         name: 'twitter:description',
         content: 'Mobile craft, web systems, and production delivery in one explorable city.',
       },
+      {
+        name: 'twitter:image',
+        content: 'https://minn-khant-thu-signal-city.esazogice18.chatgpt.site/og.png',
+      },
     ],
-    links: [{ rel: 'stylesheet', href: appCss }],
+    links: [
+      { rel: 'stylesheet', href: appCss },
+      { rel: 'canonical', href: 'https://minn-khant-thu-signal-city.esazogice18.chatgpt.site' },
+    ],
   }),
   notFoundComponent: NotFoundPage,
   shellComponent: RootDocument,
